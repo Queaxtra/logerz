@@ -1,0 +1,39 @@
+
+{
+  "name": "logerz",
+  "version": "0.1.0",
+  "description": "A lightweight, powerful, and customizable logger for Node.js applications with zero dependencies.",
+  "main": "./index.js",
+  "type": "module",
+  "author": "Queaxtra <fatih@etik.com>",
+  "license": "MIT",
+  "keywords": [
+    "log",
+    "logger",
+    "logging",
+    "console",
+    "node",
+    "nodejs",
+    "javascript",
+    "customizable",
+    "colors",
+    "winston",
+    "pino",
+    "bunyan",
+    "log4js",
+    "tracer",
+    "debug",
+    "file-logger",
+    "json-logger",
+    "lightweight",
+    "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Queaxtra/logerz.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Queaxtra/logerz/issues"
+  },
+  "homepage": "https://github.com/Queaxtra/logerz#readme"
+}
